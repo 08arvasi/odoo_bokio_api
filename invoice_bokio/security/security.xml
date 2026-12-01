@@ -4,14 +4,10 @@
   <record id="module_category_bokio" model="ir.module.category">
     <field name="name">Bokio</field>
     <field name="sequence">100</field>
-    <field name="description">Åtkomst till Bokio-fakturasynk och Bokio-kontakter</field>
   </record>
 
-  <!-- Bokio User: tillgång till fakturor och kontakter.
-       Synlig i Inställningar > Användare under rubriken "Bokio"
-       — kan tilldelas av administratörer utan att de själva behöver ha rättigheten. -->
   <record id="group_bokio_user" model="res.groups">
-    <field name="name">Bokio användare</field>
+    <field name="name">Bokio anvandare</field>
     <field name="category_id" ref="module_category_bokio"/>
     <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
   </record>
