@@ -4,7 +4,7 @@
   <!-- Odoo 19: res.groups har inte category_id/implied_ids.
        Gruppen hanteras via Instaellningar > Teknisk > Grupper. -->
   <record id="group_bokio_user" model="res.groups">
-    <field name="name">Bokio anvandare</field>
+    <field name="name">Bokio användare</field>
   </record>
 
 </odoo>
