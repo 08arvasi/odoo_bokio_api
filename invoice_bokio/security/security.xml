@@ -1,15 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
 
-  <record id="module_category_bokio" model="ir.module.category">
-    <field name="name">Bokio</field>
-    <field name="sequence">100</field>
-  </record>
-
+  <!-- Odoo 19: res.groups har inte category_id/implied_ids.
+       Gruppen hanteras via Instaellningar > Teknisk > Grupper. -->
   <record id="group_bokio_user" model="res.groups">
     <field name="name">Bokio anvandare</field>
-    <field name="category_id" ref="module_category_bokio"/>
-    <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
   </record>
 
 </odoo>
