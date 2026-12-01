@@ -5,20 +5,23 @@
   <menuitem
     id="menu_bokio_root"
     name="Bokio Invoices"
-    sequence="90"/>
+    sequence="90"
+    groups="invoice_bokio.group_bokio_user"/>
 
   <menuitem
     id="menu_bokio_invoices"
     name="Invoices"
     parent="menu_bokio_root"
     action="action_bokio_invoice"
-    sequence="10"/>
+    sequence="10"
+    groups="invoice_bokio.group_bokio_user"/>
 
   <menuitem
     id="menu_bokio_sync_log"
     name="Sync Log"
     parent="menu_bokio_root"
     action="action_bokio_sync_log"
-    sequence="20"/>
+    sequence="20"
+    groups="invoice_bokio.group_bokio_user"/>
 
 </odoo>

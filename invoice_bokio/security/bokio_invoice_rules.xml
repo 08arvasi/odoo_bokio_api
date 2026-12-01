@@ -8,7 +8,7 @@
     <field name="name">Bokio Invoice: scope to this database's Bokio contact type</field>
     <field name="model_id" ref="invoice_bokio.model_bokio_invoice"/>
     <field name="domain_force">[(1, '=', 1)]</field>
-    <field name="groups" eval="[(6, 0, [ref('base.group_user')])]"/>
+    <field name="groups" eval="[(6, 0, [ref('invoice_bokio.group_bokio_user')])]"/>
     <field name="perm_read" eval="True"/>
     <field name="perm_write" eval="True"/>
     <field name="perm_create" eval="True"/>

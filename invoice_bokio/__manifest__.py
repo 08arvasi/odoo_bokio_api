@@ -1,6 +1,6 @@
 {
     "name": "Bokio Invoice Sync",
-    "version": "19.0.1.2.3",
+    "version": "19.0.1.3.0",
     "summary": "Sync invoices from Bokio — payment confirmation on paid status",
     "description": """
 Bokio Invoice Sync
@@ -21,6 +21,7 @@ Konfiguration (Settings > Technical > System Parameters):
     "category": "Invoicing",
     "depends": ["contacts", "mail", "partner_bokio"],
     "data": [
+        "security/security.xml",
         "security/ir.model.access.csv",
         "security/bokio_invoice_rules.xml",
         "report/report_partner_statement.xml",
